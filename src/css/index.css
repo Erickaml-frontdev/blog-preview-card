@@ -77,7 +77,7 @@ article{
     font-weight: 500;
     line-height: 1.5;
     color: rgb(107, 107, 107);
-    margin: 12px 0 24px;
+    margin-bottom: 24px;
 }
 .author{
     display: flex;
