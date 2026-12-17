@@ -20,7 +20,6 @@ body{
 .container{
     width: 100%;
     max-width: 384px;
-    min-width: 327px;
     background: rgb(255,255,255);
     border: 1px solid #000;
     border-radius: 20px ;
@@ -33,7 +32,7 @@ article{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 12;
+    gap: 12px;
 }
 
 .article-img{
