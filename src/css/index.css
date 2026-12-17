@@ -6,9 +6,12 @@
   padding: 0;
 }
 
+:root{
+    --yellow: rgb(244, 208, 78);
+}
 body{
     min-height: 100vh;
-    background: rgb(244, 208, 78);
+    background: var(--yellow);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -48,7 +51,7 @@ article{
 }
 .label-highlight{
     display: inline-block;
-    background: rgb(244, 208, 78);
+    background: var(--yellow);
     padding: 4px 12px;
     border-radius: 4px;
     font-weight: 800;
@@ -68,7 +71,7 @@ article{
  }
 
  h1:hover{
-    color: rgb(244, 208, 78);
+    color: var(--yellow);
     transition: 1s ease-out;
  }
 
