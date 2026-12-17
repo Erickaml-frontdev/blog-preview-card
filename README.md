@@ -17,21 +17,13 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor]. Fron
 - [Acknowledgments](#acknowledgments)
 
 
-## Overview
-
-### Screenshot
-
-![]
-![]
-
-
 ### Links
 
-- Solution URL: (https://www.frontendmentor.io/)
-- Live Site URL: (https://pj-blog-preview-card.netlify.app/)
-- Repository URL: (https://github.com/Erickaml-frontdev/blog-preview-card)
+- Solution URL: [Add solution URL here](https://www.frontendmentor.io/)
+- Live Site URL: [Blog preview card on Netlify](https://pj-blog-preview-card.netlify.app/)
+- Repository URL: [blog-preview-card on GitHub](https://github.com/Erickaml-frontdev/blog-preview-card)
 
-## My process
+
 
 ### Built with
 
@@ -73,8 +65,6 @@ I want to keep practising spacing and layout decisions, and start using CSS cust
 - [Scrimba Frontend Developer Career Path](https://scrimba.com/) - The path I am following to learn HTML, CSS, JavaScript, and accessibility, module by module.
 - [MDN Web Docs](https://developer.mozilla.org/fr/) - My reference when I need to check how a CSS property or an HTML element really works.
 
-
-### AI Collaboration
 
 
 ## Author
