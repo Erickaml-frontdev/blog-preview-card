@@ -19,7 +19,7 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor]. Fron
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://www.frontendmentor.io/)
+- Solution URL: [Blog preview card solution](https://www.frontendmentor.io/solutions/blog-preview-card-with-semantic-html-and-flexbox-1d1V6k4UxI)
 - Live Site URL: [Blog preview card on Netlify](https://pj-blog-preview-card.netlify.app/)
 - Repository URL: [blog-preview-card on GitHub](https://github.com/Erickaml-frontdev/blog-preview-card)
 
