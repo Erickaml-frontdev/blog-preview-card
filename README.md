@@ -16,6 +16,11 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor]. Fron
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 
+### Screenshot
+
+![](./src/images/blog-preview-card-mobile.png)
+![](./src/images/blog-preview-card-desktop.png)
+
 
 ### Links
 
