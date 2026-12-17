@@ -54,7 +54,6 @@ article{
     background: var(--yellow);
     padding: 4px 12px;
     border-radius: 4px;
-    font-weight: 800;
 }
 
 .label-highlight, .publish-date, .author{
